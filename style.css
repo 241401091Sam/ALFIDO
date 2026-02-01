@@ -1,0 +1,166 @@
+* {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fffdf5;
+  color: #2b2b2b;
+}
+
+.navbar {
+  background-color: #f4c430;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: #1f1f1f;
+}
+
+.nav-link {
+  color: #1f1f1f;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #000;
+}
+
+.home-section {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #f4c430, #ffe08a);
+}
+
+.home-section h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1f1f1f;
+}
+
+.home-section h1 span {
+  color: #000;
+}
+
+.home-section h3 {
+  font-weight: 500;
+  margin-top: 10px;
+  color: #333;
+}
+
+.home-section p {
+  margin-top: 15px;
+  color: #3a3a3a;
+}
+
+.section-padding {
+  padding: 80px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #1f1f1f;
+}
+
+.skill-box {
+  background-color: #ffffff;
+  padding: 22px;
+  text-align: center;
+  font-weight: 600;
+  border-radius: 14px;
+  border: 1px solid #f1e2a0;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.skill-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.bg-light {
+  background-color: #fff9e6 !important;
+}
+
+.project-card {
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  border: 1px solid #f1e2a0;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  height: 100%;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+.project-card h4 {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #1f1f1f;
+}
+
+.project-card p {
+  color: #444;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #d9d9d9;
+  font-size: 0.95rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #f4c430;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 14px;
+  background-color: #f4c430;
+  border: none;
+  font-weight: 600;
+  border-radius: 10px;
+  color: #1f1f1f;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #e0b200;
+}
+
+.contact-info p {
+  color: #333;
+}
+
+.contact-info a {
+  color: #1f1f1f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #f4c430;
+  text-align: center;
+  padding: 18px;
+  font-weight: 500;
+  color: #1f1f1f;
+}
+
+
